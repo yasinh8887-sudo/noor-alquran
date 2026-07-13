@@ -1,0 +1,262 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Tahoma, Arial, sans-serif;
+    background:#f5f5f5;
+    color:#222;
+}
+
+header{
+    background:linear-gradient(135deg,#0b8457,#066b45);
+    color:white;
+    text-align:center;
+    padding:25px;
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+header h1{
+    margin-bottom:15px;
+}
+
+#search{
+    width:90%;
+    max-width:450px;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    font-size:17px;
+    outline:none;
+}
+
+#surahs{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    padding:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    color:#0b8457;
+    margin-bottom:10px;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.card p{
+    margin:8px 0;
+    color:#666;
+}
+
+.card button{
+    margin-top:10px;
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    background:#0b8457;
+    color:white;
+    cursor:pointer;
+}
+
+.card button:hover{
+    background:#066b45;
+}
+
+#ayahs{
+    max-width:1000px;
+    margin:20px auto;
+    padding:20px;
+}
+
+.ayah{
+    background:white;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:12px;
+    font-size:28px;
+    line-height:2.4;
+    text-align:right;
+    box-shadow:0 3px 10px rgba(0,0,0,.12);
+}
+
+.navigation{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin:20px;
+}
+
+.navigation button{
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    background:#0b8457;
+    color:white;
+    cursor:pointer;
+}
+
+.navigation button:hover{
+    background:#066b45;
+}
+
+#player,
+#reciter{
+    display:block;
+    width:90%;
+    max-width:700px;
+    margin:15px auto;
+}
+
+.dark{
+    background:#121212;
+    color:white;
+}
+
+.dark .card,
+.dark .ayah{
+    background:#1f1f1f;
+    color:white;
+}
+
+.dark header{
+    background:#000;
+}
+.logo h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.logo p{
+    font-size:18px;
+    opacity:.9;
+    margin-bottom:20px;
+}
+
+header{
+    background:linear-gradient(135deg,#0b8457,#066b45);
+    padding:40px 20px;
+}
+nav{
+    background:#066b45;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+footer{
+    background:#0b8457;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+footer p{
+    margin:5px 0;
+}
+/* ===== Responsive Design ===== */
+
+@media (max-width: 768px){
+
+    header{
+        padding:20px;
+    }
+
+    header h1{
+        font-size:28px;
+    }
+
+    #search{
+        width:95%;
+        font-size:16px;
+    }
+
+    #surahs{
+        grid-template-columns:1fr;
+        padding:15px;
+    }
+
+    .card{
+        padding:18px;
+    }
+
+    .card h2{
+        font-size:22px;
+    }
+
+    .card h3{
+        font-size:20px;
+    }
+
+    .ayah{
+        font-size:22px;
+        line-height:2;
+        padding:15px;
+    }
+
+    .navigation{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .navigation button{
+        width:100%;
+    }
+
+    nav{
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
+
+    #player,
+    #reciter{
+        width:95%;
+    }
+}
+#continueBtn{
+    display:block;
+    margin:20px auto;
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    background:#0b8457;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#continueBtn:hover{
+    background:#066b45;
+}
