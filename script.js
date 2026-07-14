@@ -91,3 +91,10 @@ if (lastSurah) {
 } else {
     continueBtn.style.display = "none";
 }
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js")
+            .then(() => console.log("Service Worker تم تسجيله بنجاح"))
+            .catch(error => console.error("خطأ:", error));
+    });
+}
